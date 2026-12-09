@@ -1,0 +1,10 @@
+# Données (trop lourdes pour GitHub)
+*.parquet
+*.jsonl
+*.csv
+*.zip
+*.pkl
+data/
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
