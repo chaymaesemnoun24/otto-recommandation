@@ -4,7 +4,7 @@
 
 Python · Pandas · NumPy · Kaggle · Co-visitation
 
-🎥 **Vidéo de présentation : [lien ]([#https://drive.google.com/file/d/1sO6Xd5xdXbWR7WpRi-guZJvV9AifrJQo/view?usp=drive_link])**
+**Vidéo de présentation : [lien](https://drive.google.com/file/d/1sO6Xd5xdXbWR7WpRi-guZJvV9AifrJQo/view?usp=drive_link)**
 
 ---
 
